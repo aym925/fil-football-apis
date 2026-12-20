@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>فِل — فهرس واجهات كرة القدم التي تعمل بلا مفتاح</title>
+<meta name="description" content="فهرس مُحرَّر لواجهات كرة القدم المجانية: أيّها يعمل بلا مفتاح، وأيّها يدعم CORS، وما حدود كل واحد.">
+<meta name="color-scheme" content="dark">
+<link rel="preload" href="assets/fonts/IBMPlexSansArabic-400-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/IBMPlexSansArabic-600-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts/plex.css">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%23101210'/><rect x='3' y='3' width='10' height='10' fill='none' stroke='%2386BC96' stroke-width='1.5'/></svg>">
+</head>
+<body data-page="home">
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <span class="brand__mark">FIL</span>
+      <span>
+        <span class="brand__name">فِل · فهرس كرة القدم</span>
+        <span class="brand__sub" data-l="en">Football Index Library</span>
+      </span>
+    </a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav" aria-label="القائمة">
+      <span data-icon="menu"></span>
+    </button>
+    <nav class="nav" id="nav" data-open="false">
+      <a class="nav__link" href="apis.html"><span data-l="ar">الفهرس</span><span data-l="en">Index</span></a>
+      <a class="nav__link" href="compare.html"><span data-l="ar">المقارنة</span><span data-l="en">Compare</span></a>
+      <a class="nav__link" href="guide.html"><span data-l="ar">الدليل</span><span data-l="en">Guide</span></a>
+      <a class="nav__link" href="playground.html"><span data-l="ar">الملعب</span><span data-l="en">Playground</span></a>
+      <a class="nav__link" href="about.html"><span data-l="ar">المنهجية</span><span data-l="en">Method</span></a>
+    </nav>
+    <div class="header-tools">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button data-lang-set="ar" aria-pressed="true">ع</button>
+        <button data-lang-set="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="hero__grid">
+      <div>
+        <div class="eyebrow">فهرس مُحرَّر · مراجعة 20 ديسمبر 2026</div>
+        <h1>كل واجهات كرة القدم<br>التي تعمل <strong>بلا مفتاح</strong>.</h1>
+        <p class="hero__lede">
+          33 واجهة، فحصتُها واحدة واحدة: أيّها يعمل بمجرد فتح الرابط، وأيّها يحتاج تسجيلًا، وأيّها يمنع متصفحك.
+          مرتّبة كي تختار في دقيقة لا في يوم.
+        </p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="apis.html">تصفّح الفهرس</a>
+          <a class="btn btn--ghost" href="guide.html">دليل البدء</a>
+          <span class="hero__note">بلا تسجيل · بلا إعلانات</span>
+        </div>
+      </div>
+      <aside class="hero__aside">
+        <div class="eyebrow" style="margin-block-end:var(--s-5)">ورقة المواصفات</div>
+        <div class="spec">
+          <div class="spec__row"><span class="spec__k">Total</span><span class="spec__v mono">33</span></div>
+          <div class="spec__row"><span class="spec__k">No key</span><span class="spec__v mono">21</span></div>
+          <div class="spec__row"><span class="spec__k">CORS open</span><span class="spec__v mono">26</span></div>
+          <div class="spec__row"><span class="spec__k">Arabic</span><span class="spec__v">وصف لكل واجهة</span></div>
+          <div class="spec__row"><span class="spec__k">Updated</span><span class="spec__v mono">2026-12-20</span></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <div class="wrap"><div class="stats">
+    <div class="stat"><div class="stat__n mono">21</div><div class="stat__l">تعمل بلا مفتاح إطلاقًا</div></div>
+    <div class="stat"><div class="stat__n mono">26</div><div class="stat__l">تعمل من المتصفح مباشرة</div></div>
+    <div class="stat"><div class="stat__n mono">8</div><div class="stat__l">فئات مصنّفة داخل الفهرس</div></div>
+    <div class="stat"><div class="stat__n mono">0</div><div class="stat__l">طلبات خارجية لتحميل الصفحة</div></div>
+  </div></div>
+
+  <section class="section wrap">
+    <div class="section__head">
+      <div>
+        <div class="eyebrow">نقطة البداية</div>
+        <h2>ستّ واجهات تكفي لبناء أول نسخة اليوم</h2>
+      </div>
+      <p class="small dim">كل واحدة منها تعمل بمجرد فتح الرابط: بلا تسجيل، بلا بطاقة، بلا انتظار موافقة.</p>
+    </div>
+    <div id="featured"></div>
+  </section>
+
+  <section class="section wrap">
+    <div class="section__head">
+      <div>
+        <div class="eyebrow">الطريقة</div>
+        <h2>كيف رُتِّب هذا الفهرس</h2>
+      </div>
+      <p class="small dim">ثلاثة أسئلة لكل واجهة، والإجابة تُنشر كما هي حتى لو كانت «لا».</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="step__n mono">01</div>
+        <div>
+          <h3>هل تعمل بلا مفتاح فعلًا؟</h3>
+          <p>واجهات كثيرة تُوصَف بأنها مجانية ثم تطلب تسجيلًا عند أول طلب. فصلتُ الاثنين في تبويبين منفصلين، ولا أخلط بينهما.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step__n mono">02</div>
+        <div>
+          <h3>هل يستطيع متصفحك استدعاءها؟</h3>
+          <p>سياسة CORS تحدّد إن كان الطلب من صفحة ويب سينجح أو يحتاج خادمًا وسيطًا. هذا العمود يوفّر عليك ساعة تشخيص.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step__n mono">03</div>
+        <div>
+          <h3>ما حدودها وما ثمنها الحقيقي؟</h3>
+          <p>حد الطلبات، وعمق التغطية، وهل البيانات مجتمعية قد تتأخر. مكتوبة بجانب كل اسم، لا في صفحة أسعار منفصلة.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section wrap">
+    <div class="two-col">
+      <div>
+        <div class="eyebrow" style="margin-block-end:var(--s-4)">ما لا تجده هنا</div>
+        <p class="pull">لا أُدرج واجهة لم أقرأ توثيقها، ولا أُخفي أن بعضها بيانات مجتمعية قد تتأخر دقائق.</p>
+      </div>
+      <div class="stack-4">
+        <p class="small" style="color:var(--c-ink-soft)">الفهرس مبني على قراءة توثيق كل مزوّد وعلى مستودع public-apis، وليس على وعود إعلانية. لم أستدعِ كل نقطة نهاية حيًّا وقت البناء، ولذلك تجد صفحة <a class="link-underline" href="playground.html">الملعب</a> تنفّذ الطلب من متصفحك أنت وترى الاستجابة الحقيقية.</p>
+        <p class="small" style="color:var(--c-ink-soft)">لا توجد هنا واجهات كشط صفحات (scraping) لأنها تتعطّل مع أول تغيير في الموقع المصدر، ولا واجهات مدفوعة مخفية خلف «تجربة مجانية».</p>
+        <a class="btn btn--ghost btn--sm" href="about.html">المنهجية كاملة</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div class="footer__col">
+        <div class="brand__mark" style="display:inline-block;margin-block-end:var(--s-4)">FIL</div>
+        <p class="small dim" style="max-width:34ch">
+          <span data-l="ar">فهرس مُحرَّر يدويًا لواجهات كرة القدم التي تعمل بلا مفتاح، مع فصل صريح عمّا يحتاج تسجيلًا. لا إعلانات، ولا روابط إحالة.</span>
+          <span data-l="en">A hand-edited index of football APIs that work without a key, with an explicit split from those that need signup. No ads, no referral links.</span>
+        </p>
+      </div>
+      <div class="footer__col">
+        <h4>الصفحات</h4>
+        <ul>
+          <li><a href="apis.html">الفهرس الكامل</a></li>
+          <li><a href="compare.html">المقارنة</a></li>
+          <li><a href="guide.html">دليل البدء</a></li>
+          <li><a href="playground.html">الملعب</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>المصادر</h4>
+        <ul>
+          <li><a href="https://github.com/public-apis/public-apis" target="_blank" rel="noopener">public-apis</a></li>
+          <li><a href="https://www.football-data.co.uk/data.php" target="_blank" rel="noopener">Football-Data.co.uk</a></li>
+          <li><a href="https://github.com/openfootball" target="_blank" rel="noopener">OpenFootball</a></li>
+          <li><a href="https://github.com/statsbomb/open-data" target="_blank" rel="noopener">StatsBomb Open Data</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>الترخيص</h4>
+        <ul>
+          <li class="dim">الكود: MIT</li>
+          <li class="dim">النصوص: CC BY 4.0</li>
+          <li class="dim">البيانات: لكل مزوّد</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__base">
+      <span>FIL · إصدار 1.0 · 20/12/2026</span>
+      <span>33 واجهة · 21 بلا مفتاح · مراجعة 2026-12-20</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/icons.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,103 @@
+/* ==========================================================================
+   FIL — Design Tokens
+   ملف واحد لكل قرار بصري: ألوان، خطوط، مقاسات نص، مسافات، زوايا، حدود، حركة.
+   لا تُعرَّف هذه القيم في أي ملف آخر. كل الصفحات تعتمد عليها.
+   ========================================================================== */
+
+:root {
+  /* --- Color: paper & ink, inverted for a dark reading surface --------- */
+  --c-bg:            #101210; /* خلفية الصفحة */
+  --c-bg-sunk:       #0B0D0A; /* أعمق، للأشرطة والفواصل */
+  --c-surface:       #161915; /* سطح مرتفع: بطاقة، لوحة */
+  --c-surface-2:     #1B1F1A; /* سطح ثانٍ: حقل، شريحة */
+  --c-line:          #262A23; /* خط شعري */
+  --c-line-strong:   #3A4036; /* خط عند التحويم أو الحد الفعّال */
+
+  --c-ink:           #F6F4EE; /* النص الأساسي: عاجي */
+  --c-ink-soft:      #D8D5CA; /* نص ثانوي */
+  --c-ink-muted:     #9AA096; /* تسميات، أرقام فهرس */
+  --c-ink-faint:     #6E736A; /* نص معطّل */
+
+  --c-accent:        #2E6B3F; /* الأخضر: تعبئة فقط */
+  --c-accent-hover:  #377A49;
+  --c-accent-text:   #86BC96; /* الأخضر كلون نص على الخلفية الداكنة */
+  --c-accent-wash:   #16241A; /* تعبئة خفيفة جدًا */
+  --c-on-accent:     #F4F8F1; /* نص فوق الأخضر */
+
+  --c-warn:          #B4552B; /* خطأ */
+  --c-warn-text:     #D98B62;
+  --c-warn-wash:     #241811;
+
+  /* --- Type ----------------------------------------------------------- */
+  --f-sans: "IBM Plex Sans Arabic", "Noto Sans Arabic", "Segoe UI", system-ui, sans-serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+
+  --fs-display: clamp(2.75rem, 6.2vw, 5.5rem);
+  --fs-h1:      clamp(2.1rem, 4.4vw, 3.4rem);
+  --fs-h2:      clamp(1.55rem, 2.6vw, 2.25rem);
+  --fs-h3:      1.25rem;
+  --fs-h4:      1.0625rem;
+  --fs-body:    1.0625rem;
+  --fs-small:   0.9375rem;
+  --fs-micro:   0.8125rem;
+  --fs-label:   0.75rem;
+
+  --lh-display: 1.06;
+  --lh-heading: 1.22;
+  --lh-body:    1.8;
+  --lh-tight:   1.5;
+
+  --fw-light: 300;
+  --fw-reg:   400;
+  --fw-med:   500;
+  --fw-semi:  600;
+  --fw-bold:  700;
+
+  --ls-label: 0.16em;   /* تتبّع حروف التسميات اللاتينية */
+  --ls-tight: -0.02em;
+
+  /* --- Space (شبكة 4) -------------------------------------------------- */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 32px;
+  --s-7: 48px;
+  --s-8: 64px;
+  --s-9: 96px;
+  --s-10: 128px;
+
+  /* --- Radius: حادّ، أقرب للحبر على الورق ------------------------------- */
+  --r-1: 2px;
+  --r-2: 3px;
+  --r-pill: 999px;
+
+  /* --- Border --------------------------------------------------------- */
+  --bw: 1px;
+  --b-hair: var(--bw) solid var(--c-line);
+  --b-strong: var(--bw) solid var(--c-line-strong);
+
+  /* --- Layout --------------------------------------------------------- */
+  --w-page: 1220px;
+  --w-text: 68ch;
+  --w-narrow: 52ch;
+  --gutter: var(--s-5);
+  --header-h: 68px;
+
+  /* --- Motion: قصير وهادئ --------------------------------------------- */
+  --e-out: cubic-bezier(.2,.6,.2,1);
+  --t-fast: 120ms;
+  --t-base: 200ms;
+  --t-slow: 380ms;
+
+  /* --- Elevation: ظل واحد فقط، للطبقات العائمة ------------------------ */
+  --shadow-1: 0 12px 32px -18px rgba(0,0,0,.85);
+}
+
+@media (min-width: 768px) {
+  :root { --gutter: var(--s-7); }
+}
+@media (min-width: 1200px) {
+  :root { --gutter: var(--s-8); }
+}

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الدليل — فِل</title>
+<meta name="description" content="من رابط إلى جدول بيانات: أربع خطوات بأمثلة عملية.">
+<meta name="color-scheme" content="dark">
+<link rel="preload" href="assets/fonts/IBMPlexSansArabic-400-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/IBMPlexSansArabic-600-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts/plex.css">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%23101210'/><rect x='3' y='3' width='10' height='10' fill='none' stroke='%2386BC96' stroke-width='1.5'/></svg>">
+</head>
+<body data-page="guide">
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <span class="brand__mark">FIL</span>
+      <span>
+        <span class="brand__name">فِل · فهرس كرة القدم</span>
+        <span class="brand__sub" data-l="en">Football Index Library</span>
+      </span>
+    </a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav" aria-label="القائمة">
+      <span data-icon="menu"></span>
+    </button>
+    <nav class="nav" id="nav" data-open="false">
+      <a class="nav__link" href="apis.html"><span data-l="ar">الفهرس</span><span data-l="en">Index</span></a>
+      <a class="nav__link" href="compare.html"><span data-l="ar">المقارنة</span><span data-l="en">Compare</span></a>
+      <a class="nav__link" href="guide.html" aria-current="page"><span data-l="ar">الدليل</span><span data-l="en">Guide</span></a>
+      <a class="nav__link" href="playground.html"><span data-l="ar">الملعب</span><span data-l="en">Playground</span></a>
+      <a class="nav__link" href="about.html"><span data-l="ar">المنهجية</span><span data-l="en">Method</span></a>
+    </nav>
+    <div class="header-tools">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button data-lang-set="ar" aria-pressed="true">ع</button>
+        <button data-lang-set="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero" style="padding-block:var(--s-9) var(--s-6)">
+    <div class="eyebrow">الدليل</div>
+    <h1 style="font-size:var(--fs-h1);margin-block:var(--s-4) var(--s-4)">من رابط إلى جدول بيانات</h1>
+    <p class="lede">أربع خطوات عملية، بأمثلة تعمل فعلًا على واجهة OpenLigaDB لأنها لا تحتاج مفتاحًا ولا إعدادًا.</p>
+  </section>
+
+  <section class="section" style="border-block-start:0;padding-block-start:0">
+    <div class="steps">
+      <div class="step">
+        <div class="step__n mono">01</div>
+        <div>
+          <h3>اطلب الرابط كما هو</h3>
+          <p>ابدأ بـ curl قبل أي كود. إن لم يرجع الرابط JSON نظيفًا في الطرفية، فلن ينفعه إطار عمل.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step__n mono">02</div>
+        <div>
+          <h3>اعرف حدود الطلبات قبل التصميم</h3>
+          <p>الحدود اليومية تُغيّر معماريتك: مع 100 طلب في اليوم لا يمكنك استدعاء الواجهة عند كل تحميل صفحة. خزّن الاستجابة في قاعدة بياناتك وأعد استخدامها.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step__n mono">03</div>
+        <div>
+          <h3>افترض أن المزوّد سيسقط</h3>
+          <p>كل واجهة مجانية ستتعطّل يومًا. اجعل لكل قراءة مسارًا بديلًا، واكتب تاريخ آخر تحديث ناجح على الشاشة.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step__n mono">04</div>
+        <div>
+          <h3>اقرأ شرط الترخيص لا السعر</h3>
+          <p>«مجاني» لا تعني «أعد النشر كما تشاء». بيانات بعض المزوّدين لا يجوز تخزينها أو عرضها تجاريًا، وهذا مكتوب في توثيقهم لا في صفحتهم الرئيسية.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section__head">
+      <div>
+        <div class="eyebrow">أمثلة</div>
+        <h2>نفس الطلب بثلاث لغات</h2>
+      </div>
+      <p class="small dim">الرابط: <span class="mono micro">api.openligadb.de/getmatchdata/bl1/2025/2026</span></p>
+    </div>
+
+    <div class="code" data-tabs>
+      <div class="code__bar">
+        <div class="tabs" role="tablist" style="border:0;padding:0">
+          <button class="tab" role="tab" aria-selected="true" data-tab="c1">curl</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="c2">JavaScript</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="c3">Python</button>
+        </div>
+        <button class="copy-btn" data-copy=".code pre"><span data-icon="copy"></span> نسخ</button>
+      </div>
+      <div data-pane="c1"><pre>curl -s 'https://api.openligadb.de/getmatchdata/bl1/2025/2026' \
+  -H 'accept: application/json' \
+  | jq '.[0] | {home: .team1.teamName, away: .team2.teamName, score: .matchResults}'</pre></div>
+      <div data-pane="c2" hidden><pre>const res = await fetch("https://api.openligadb.de/getmatchdata/bl1/2025/2026");
+if (!res.ok) throw new Error("HTTP " + res.status);
+
+const matches = await res.json();
+const played = matches.filter(m =&gt; m.matchIsFinished);
+
+console.log(played.length + " مباراة منتهية");
+console.log(played.at(-1).team1.teamName);</pre></div>
+      <div data-pane="c3" hidden><pre>import httpx
+
+URL = "https://api.openligadb.de/getmatchdata/bl1/2025/2026"
+
+with httpx.Client(timeout=10) as client:
+    r = client.get(URL, headers={"accept": "application/json"})
+    r.raise_for_status()
+    matches = r.json()
+
+played = [m for m in matches if m["matchIsFinished"]]
+print(len(played), "matches")</pre></div>
+    </div>
+
+    <p class="micro dim" style="margin-block-start:var(--s-4)">
+      ملاحظة: الطلب أعلاه من متصفحك يحتاج CORS مدعومًا. OpenLigaDB يدعمه، لكن لو جرّبت واجهة أخرى بلا دعم فانقل نفس الكود إلى خادم.
+    </p>
+  </section>
+
+  <section class="section">
+    <div class="two-col">
+      <div>
+        <div class="eyebrow" style="margin-block-end:var(--s-4)">خطأ شائع</div>
+        <p class="pull">لا تخزّن استجابة API في واجهة المستخدم. خزّنها في طبقة واحدة، وإلا ستنتهي بثلاث نسخ من نفس البيانات المتناقضة.</p>
+      </div>
+      <div class="stack-4 small" style="color:var(--c-ink-soft)">
+        <p>الصفحة التي تستدعي الواجهة عند كل تحميل تستهلك حدّك اليومي في ساعة اختبار واحدة. الأفضل: مهمة مجدولة كل عشر دقائق تكتب في جدولك، والواجهة تقرأ من جدولك.</p>
+        <p>هذا يحلّ ثلاث مشكلات معًا: حدود الطلبات، وانقطاع المزوّد، وسرعة الصفحة.</p>
+        <a class="btn btn--primary" href="playground.html">جرّب واجهة الآن</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div class="footer__col">
+        <div class="brand__mark" style="display:inline-block;margin-block-end:var(--s-4)">FIL</div>
+        <p class="small dim" style="max-width:34ch">
+          <span data-l="ar">فهرس مُحرَّر يدويًا لواجهات كرة القدم التي تعمل بلا مفتاح، مع فصل صريح عمّا يحتاج تسجيلًا. لا إعلانات، ولا روابط إحالة.</span>
+          <span data-l="en">A hand-edited index of football APIs that work without a key, with an explicit split from those that need signup. No ads, no referral links.</span>
+        </p>
+      </div>
+      <div class="footer__col">
+        <h4>الصفحات</h4>
+        <ul>
+          <li><a href="apis.html">الفهرس الكامل</a></li>
+          <li><a href="compare.html">المقارنة</a></li>
+          <li><a href="guide.html">دليل البدء</a></li>
+          <li><a href="playground.html">الملعب</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>المصادر</h4>
+        <ul>
+          <li><a href="https://github.com/public-apis/public-apis" target="_blank" rel="noopener">public-apis</a></li>
+          <li><a href="https://www.football-data.co.uk/data.php" target="_blank" rel="noopener">Football-Data.co.uk</a></li>
+          <li><a href="https://github.com/openfootball" target="_blank" rel="noopener">OpenFootball</a></li>
+          <li><a href="https://github.com/statsbomb/open-data" target="_blank" rel="noopener">StatsBomb Open Data</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>الترخيص</h4>
+        <ul>
+          <li class="dim">الكود: MIT</li>
+          <li class="dim">النصوص: CC BY 4.0</li>
+          <li class="dim">البيانات: لكل مزوّد</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__base">
+      <span>FIL · إصدار 1.0 · 20/12/2026</span>
+      <span>33 واجهة · 21 بلا مفتاح · مراجعة 2026-12-20</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/icons.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
